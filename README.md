@@ -195,6 +195,7 @@ This list collects **256 hand-vetted repositories**: individual skills, curated 
 - **[kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design)** — Design reference skills and installation tooling for coding agents.
 - **[tigerless-labs/design-harness](https://github.com/tigerless-labs/design-harness)** — A design-specific harness for AI coding agents
 - **[bergside/design-md-figma](https://github.com/bergside/design-md-figma)** — Extract Figma styles into DESIGN.md and SKILL.md guidance.
+- **[PerrinYong/profile-craft](https://github.com/PerrinYong/profile-craft)** — Design, audit, and Playwright-verify GitHub Profile READMEs and developer portfolios across desktop, mobile, dark, and light themes.
 
 ### Diagrams & Visualization
 - **[tt-a1i/archify](https://github.com/tt-a1i/archify)** — Generate architecture and workflow diagrams from plain English
