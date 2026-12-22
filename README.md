@@ -2,7 +2,7 @@
 
 > A curated list of the most-starred, community-loved [Agent Skills](https://www.anthropic.com/news/agent-skills) — repositories built around `SKILL.md` files that teach AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, and others) new capabilities.
 
-This list collects **256 hand-vetted repositories**: individual skills, curated collections, official vendor skills, and the tooling around them.
+This list collects **257 hand-vetted repositories**: individual skills, curated collections, official vendor skills, and the tooling around them.
 
 ## Contents
 
@@ -284,6 +284,7 @@ This list collects **256 hand-vetted repositories**: individual skills, curated 
 - **[Agentchengfeng/chengfeng-videocut-skills](https://github.com/Agentchengfeng/chengfeng-videocut-skills)** — Skills for video editing workflows with Claude Code.
 - **[NarratorAI-Studio/narrator-ai-cli-skill](https://github.com/NarratorAI-Studio/narrator-ai-cli-skill)** — Create movie-style narration videos
 - **[SamurAIGPT/Generative-Media-Skills](https://github.com/SamurAIGPT/Generative-Media-Skills)** — Generate multimodal media (image, audio, video) with one toolkit
+- **[Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** — Review composition previews and design references in a local video-editing workflow for coding agents.
 
 ### Mobile & Apple
 - **[twostraws/SwiftUI-Agent-Skill](https://github.com/twostraws/SwiftUI-Agent-Skill)** — Get Paul Hudson's guidance for writing modern SwiftUI
