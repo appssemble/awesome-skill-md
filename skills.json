@@ -1,7 +1,7 @@
 {
   "title": "Awesome SKILL.md repositories",
-  "count": 256,
-  "totalSkillFiles": 10860,
+  "count": 257,
+  "totalSkillFiles": 10862,
   "skills": [
     {
       "name": "obra/superpowers",
@@ -13305,6 +13305,22 @@
       "skillCount": 73,
       "skillRoot": "",
       "skillRootUrl": "https://github.com/SamurAIGPT/Generative-Media-Skills/tree/main"
+    },
+    {
+      "name": "Orkas-AI/Orkas-VideoStudio",
+      "owner": "Orkas-AI",
+      "repo": "Orkas-VideoStudio",
+      "url": "https://github.com/Orkas-AI/Orkas-VideoStudio",
+      "category": "Media: Image & Video",
+      "description": "Review composition previews and design references in a local video-editing workflow for coding agents.",
+      "branch": "main",
+      "skillFiles": [
+        "packages/skills/composition-design-review/SKILL.md",
+        "packages/skills/design-system-importer/SKILL.md"
+      ],
+      "skillCount": 2,
+      "skillRoot": "packages/skills",
+      "skillRootUrl": "https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills"
     },
     {
       "name": "twostraws/SwiftUI-Agent-Skill",
