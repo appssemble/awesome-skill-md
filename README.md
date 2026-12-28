@@ -124,6 +124,7 @@ This list collects **256 hand-vetted repositories**: individual skills, curated 
 - **[shinpr/sub-agents-skills](https://github.com/shinpr/sub-agents-skills)** — Cross-LLM sub-agent orchestration for multiple AI coding agents via Agent Skills
 - **[moonrunnerkc/skillcheck](https://github.com/moonrunnerkc/skillcheck)** — Validate SKILL.md metadata, references, and release policies.
 - **[joeynyc/skillscore](https://github.com/joeynyc/skillscore)** — CLI tool that evaluates AI agent skills and produces quality scores. Works with any SKILL.md-based skill from skills.sh, ClawHub, GitHub, or local directories.
+- **[Mine-FNL/skillmd-lint-vscode](https://github.com/Mine-FNL/skillmd-lint-vscode)** — VS Code extension that runs the skillmd-lint CLI on SKILL.md files and surfaces findings in the Problems panel as you type
 
 ### Security
 - **[cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)** — Cloudflare skill for structured security audits of code and configuration.
